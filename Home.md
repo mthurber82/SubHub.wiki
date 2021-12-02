@@ -1,8 +1,10 @@
 Welcome to the project2 wiki!
+
 ## **Model** > sequelize
 * index
 * User
 * Subscriptions
+
 ## **View** > use handlebars
 * login
 * homepage
@@ -23,10 +25,20 @@ Welcome to the project2 wiki!
 ## **db**
 * schema.sql
 
-## Seeds
+## **Seeds**
 
-NOTES:
+## **NOTES:**
 * Subscription logos
 
-NICE TO HAVES:
+## **NICE TO HAVES:**
 * Delete subscription
+* Create user and delete user feature
+
+**## Major New Features/ Add ons**
+* Link subscriptions to 3rd partys
+* Pay bills via site
+* Suggest trending subscriptions/products
+* Share account with others
+* Show usage stats
+* Spend analysis: do you pay more than others? How much do you spend per month
+* Prepopulated list of subscriptions / recommended text?
