@@ -7,6 +7,7 @@ Welcome to the project2 wiki!
 
 ## **View** > use handlebars
 * login
+* User Account Creation
 * homepage
 * subscription creation
 * View all subscriptions page
@@ -35,7 +36,7 @@ Welcome to the project2 wiki!
 * Delete subscription
 * Create user and delete user feature
 
-**## Major New Features/ Add ons**
+## **Major New Features/ Add ons**
 * Link subscriptions to 3rd partys
 * Pay bills via site
 * Suggest trending subscriptions/products
