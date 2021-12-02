@@ -1,25 +1,29 @@
 Welcome to the project2 wiki!
-**Model**
+## **Model** > sequelize
 * index
 * User
 * Subscriptions
-**View** > use handlebars
+## **View** > use handlebars
 * login
 * homepage
 * subscription creation
 * View all subscriptions page
 * View single subscription page
 
-**Controller**
+## **Controller**
 * GET route for All subscriptions
 * GET route for single subscription (by ID)
 * POST route for creating new subscription
 * POST route for login
 * POST route for logout
-**UTILS**
+
+## **UTILS**
 * Middleware
-**db**
+
+## **db**
 * schema.sql
+
+## Seeds
 
 NOTES:
 * Subscription logos
