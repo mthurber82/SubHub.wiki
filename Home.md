@@ -29,6 +29,7 @@ Welcome to the project2 wiki!
 
 ## **NOTES:**
 * Subscription logos
+* Plan to hard code recommendations initially
 
 ## **NICE TO HAVES:**
 * Delete subscription
