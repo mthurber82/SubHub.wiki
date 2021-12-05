@@ -10,3 +10,7 @@
 10. Create the link to mysql with the following: heroku addons:create jawsdb (if you have no payment method on file you will be asked to put one in before running this command. It will give you the link to get this done.)
 11. A new env variable will be created under Settings>Config Vars in heroku
 12. To seed the db, run heroku run node seeds/seed.js (or whatever your file path is)
+
+Helpful links:
+* https://devcenter.heroku.com/articles/jawsdb
+* https://devcenter.heroku.com/articles/config-vars
